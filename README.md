@@ -1,19 +1,13 @@
-<p align="center">
-  <img src="Doc/Brand.svg" alt="HolyC-fmt — TempleOS font, sword and scales" width="960">
-</p>
-
 # HolyC-fmt
 
-**A HolyC formatter, written in HolyC.** Two-space indentation and TempleOS's tab storage, with strings, tokens and embedded sprites preserved.
+Open the formatter, choose **Load sample** and click **Format**. HolyC-fmt indents the Fibonacci example two spaces per level and preserves the strings, tokens and embedded sprites. The formatter itself is written in HolyC.
 
-**[Format HolyC in your browser →](https://templeosweb.netlify.app/Apps/Editor/Format.html)**
+[![HolyC-fmt lays out a Fibonacci function beside the original source](Doc/Demo.webp)](https://templeosweb.netlify.app/Apps/Editor/Format.html)
 
----
+[Format HolyC in your browser](https://templeosweb.netlify.app/Apps/Editor/Format.html)
 
 <details>
 <summary><b>Use from a shell</b></summary>
-
-<br>
 
 Install Node.js and place HolyC-wasm beside this checkout:
 
@@ -30,12 +24,8 @@ Set `HOLYC_WASM` to use a different compiler checkout.
 
 </details>
 
----
-
 <details>
 <summary><b>Use in TempleOS</b></summary>
-
-<br>
 
 Copy `HolyCFmt.HC` and `FmtUtils.HC` to the same directory on the TempleOS disk, change to that directory, then run:
 
@@ -50,12 +40,8 @@ This rewrites matching source files recursively. The command is named `HolyCFmt`
 
 </details>
 
----
-
 <details>
 <summary><b>Layout and checks</b></summary>
-
-<br>
 
 The formatter follows Terry's `EdRICode` reindentation and `S2T` space-to-tab storage. It leaves operator spacing alone and keeps DolDoc binary tails intact.
 
@@ -69,13 +55,13 @@ npm test
 
 </details>
 
----
-
 <details>
 <summary><b>Credits</b></summary>
 
-<br>
+TempleOS, HolyC, the sword-and-scales artwork and the 8×8 system font were created by **Terry A. Davis**. TempleOS is public domain. The project banner uses its font and artwork.
 
-TempleOS, HolyC, the sword-and-scales artwork and the 8×8 system font were created by **Terry A. Davis**. TempleOS is public domain. The banner uses its font and artwork.
+<p align="center">
+  <img src="Doc/Brand.svg" alt="HolyC-fmt. TempleOS font, sword and scales" width="960">
+</p>
 
 </details>
