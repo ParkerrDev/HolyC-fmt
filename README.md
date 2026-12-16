@@ -1,10 +1,14 @@
 # HolyC-fmt
 
-Open the formatter, choose **Load sample** and click **Format**. HolyC-fmt indents the Fibonacci example two spaces per level and preserves the strings, tokens and embedded sprites. The formatter itself is written in HolyC.
+Format HolyC source in the browser or from the command line.
 
-[![HolyC-fmt lays out a Fibonacci function beside the original source](Doc/Demo.webp)](https://templeosweb.netlify.app/Apps/Editor/Format.html)
+[Format HolyC](https://templeosweb.netlify.app/apps/editor/format)
 
-[Format HolyC in your browser](https://templeosweb.netlify.app/Apps/Editor/Format.html)
+<p align="center">
+  <a href="https://templeosweb.netlify.app/apps/editor/format">
+    <img src="https://api.microlink.io?url=https://templeosweb.netlify.app/apps/editor/format&amp;screenshot=true&amp;fullpage=true&amp;crop=center&amp;embed=screenshot.url" alt="HolyC formatter" width="100%">
+  </a>
+</p>
 
 <details>
 <summary><b>Use from a shell</b></summary>
